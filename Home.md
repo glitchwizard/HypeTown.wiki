@@ -1,4 +1,4 @@
-#Request chain explanation, step by step. 
+# Request chain explanation, step by step. 
 
 ### 1. User input for location generates a list of shows
   - Songkick API returns list of shows from query
